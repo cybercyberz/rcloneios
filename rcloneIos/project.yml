@@ -1,0 +1,42 @@
+name: rcloneIos
+options:
+  bundleIdPrefix: com.rcloneios
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.0"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    DEVELOPMENT_TEAM: ""
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.9"
+
+targets:
+  rcloneIos:
+    type: application
+    platform: iOS
+    sources:
+      - path: rcloneIos
+        excludes:
+          - "**/.DS_Store"
+    resources:
+      - path: rcloneIos/Resources/Assets.xcassets
+      - path: rcloneIos/Info.plist
+    settings:
+      base:
+        INFOPLIST_FILE: rcloneIos/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.rcloneios.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
+        ENABLE_BITCODE: NO
+        CODE_SIGN_STYLE: Automatic
+        OTHER_LDFLAGS: "-ObjC -lc++"
+    dependencies:
+      # Gomobile framework temporarily disabled due to Go 1.21+ linker issues
+      # - framework: Frameworks/Gomobile.xcframework
+      #   embed: true
+      - sdk: Security.framework
+      - sdk: Foundation.framework

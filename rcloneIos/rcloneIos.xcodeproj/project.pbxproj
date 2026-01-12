@@ -1,0 +1,472 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0445F487908999C2DD471D6B /* FileListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 426E2C5FBA96053A88292B27 /* FileListView.swift */; };
+		C3A1B2D4E5F678901234ABCD /* FolderPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4B2C3E5F6789012345ABCDE /* FolderPickerView.swift */; };
+		1B72C1F9182E693B461AA81E /* TransferListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121A3111827D26BF7D601CF2 /* TransferListView.swift */; };
+		25FEE0AABB7895B4C34B43D6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B315D87BDF192E98D658501 /* ContentView.swift */; };
+		2EE59C25639657929CE7C72E /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D60CED18514827D5AAFC254 /* Security.framework */; };
+		43F08E078FED99E28A43492D /* RcloneBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = B57A7D428BC52680B60BBFE6 /* RcloneBridge.swift */; };
+		7A8E3C1D92F45AB8C3D70E9F /* OAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C4D5E2F13A67B9C4E80D1A2 /* OAuthService.swift */; };
+		451518EA8BC7F47DE4AC7B4E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB4F985E643DDF5C5ABAC75D /* SettingsView.swift */; };
+		494F0BA29416785243A50FC6 /* FilesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2AAEBB06C52AEEB97F0F2E /* FilesViewModel.swift */; };
+		5E1E3ABD6BA7FB700CEA0601 /* RcloneService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2145B87E0189067A1A39BB /* RcloneService.swift */; };
+		65DB55B3CD99B59E3C98477B /* RemoteListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BFB8599DB152305393C6FA /* RemoteListView.swift */; };
+		68B256A034F5CA21EA32FD6D /* TransfersViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AECF36CD4E983AA1C68F8FBB /* TransfersViewModel.swift */; };
+		6E4F648E1CB2CEABF282D2D8 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBAC6D8C01C2039AD813D46 /* Extensions.swift */; };
+		88D59126B73ACCB28DED6E36 /* RemotesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A047F6884B001FB4CD76680 /* RemotesViewModel.swift */; };
+		96D9682AD48BEE4F86EFE76B /* rcloneIosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A7711DF0C8C7EA2E504D456 /* rcloneIosApp.swift */; };
+		9F991942164D001464F6CE7F /* TransferJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244EE9402C9EFC46760CFA9F /* TransferJob.swift */; };
+		A4F8F4B135BE2BB101EE94B2 /* FileDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA74D52C72683B29A7EEE88D /* FileDetailView.swift */; };
+		B37A1866D75C0FCDB9CE02AB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF3EBA114209322BD7C838C0 /* Assets.xcassets */; };
+		F14B04A67F0EF6B088E9C671 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 05F71B83DDC80867D42D6FF8 /* Foundation.framework */; };
+		F1EEA5C4A2602051E32ECC80 /* AddRemoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D3123702ADA072E67C3AE82 /* AddRemoteView.swift */; };
+		F4A8C1A185A37E31BF9B0E1D /* Remote.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0C04145EFF0047E494C9EE2 /* Remote.swift */; };
+		F57E3924476C6A769EEEEEBA /* FileItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5581F9B46E723964D5572E39 /* FileItem.swift */; };
+		E5A1B2C3D4F56789ABCD1234 /* ThumbnailService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6B2C3D4E5A678901234ABCD /* ThumbnailService.swift */; };
+		A7B8C9D0E1F23456789ABCDE /* FileGridItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C9D0E1F2345678901ABCDE /* FileGridItemView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05F71B83DDC80867D42D6FF8 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		121A3111827D26BF7D601CF2 /* TransferListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferListView.swift; sourceTree = "<group>"; };
+		8C4D5E2F13A67B9C4E80D1A2 /* OAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OAuthService.swift; sourceTree = "<group>"; };
+		1A047F6884B001FB4CD76680 /* RemotesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemotesViewModel.swift; sourceTree = "<group>"; };
+		1B2145B87E0189067A1A39BB /* RcloneService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RcloneService.swift; sourceTree = "<group>"; };
+		244EE9402C9EFC46760CFA9F /* TransferJob.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferJob.swift; sourceTree = "<group>"; };
+		2D60CED18514827D5AAFC254 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		2EBAC6D8C01C2039AD813D46 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		318650769DB71EF6E599E92C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3D3123702ADA072E67C3AE82 /* AddRemoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRemoteView.swift; sourceTree = "<group>"; };
+		40BFB8599DB152305393C6FA /* RemoteListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteListView.swift; sourceTree = "<group>"; };
+		426E2C5FBA96053A88292B27 /* FileListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileListView.swift; sourceTree = "<group>"; };
+		D4B2C3E5F6789012345ABCDE /* FolderPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderPickerView.swift; sourceTree = "<group>"; };
+		5581F9B46E723964D5572E39 /* FileItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileItem.swift; sourceTree = "<group>"; };
+		6A7711DF0C8C7EA2E504D456 /* rcloneIosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = rcloneIosApp.swift; sourceTree = "<group>"; };
+		6F2AAEBB06C52AEEB97F0F2E /* FilesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilesViewModel.swift; sourceTree = "<group>"; };
+		8B315D87BDF192E98D658501 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA74D52C72683B29A7EEE88D /* FileDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileDetailView.swift; sourceTree = "<group>"; };
+		AECF36CD4E983AA1C68F8FBB /* TransfersViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransfersViewModel.swift; sourceTree = "<group>"; };
+		AF3EBA114209322BD7C838C0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B57A7D428BC52680B60BBFE6 /* RcloneBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RcloneBridge.swift; sourceTree = "<group>"; };
+		C0C04145EFF0047E494C9EE2 /* Remote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Remote.swift; sourceTree = "<group>"; };
+		DB4F985E643DDF5C5ABAC75D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F5E4D356FEEEFC3E1A36ECF8 /* rcloneIos.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = rcloneIos.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6B2C3D4E5A678901234ABCD /* ThumbnailService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailService.swift; sourceTree = "<group>"; };
+		B8C9D0E1F2345678901ABCDE /* FileGridItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileGridItemView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F02F5C13024C259C4B404F48 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2EE59C25639657929CE7C72E /* Security.framework in Frameworks */,
+				F14B04A67F0EF6B088E9C671 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		246088BE1ABB40072ABC23F9 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6F2AAEBB06C52AEEB97F0F2E /* FilesViewModel.swift */,
+				1A047F6884B001FB4CD76680 /* RemotesViewModel.swift */,
+				AECF36CD4E983AA1C68F8FBB /* TransfersViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		3705CB3B9B400A1FB710D969 = {
+			isa = PBXGroup;
+			children = (
+				BF4906A0792A0812D747843A /* rcloneIos */,
+				3A93A25F479782F9D7CBD827 /* Frameworks */,
+				64C10DE1AC71306E0B4CAF9D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		389D3B4B316F6A8C63F3DA13 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5581F9B46E723964D5572E39 /* FileItem.swift */,
+				C0C04145EFF0047E494C9EE2 /* Remote.swift */,
+				244EE9402C9EFC46760CFA9F /* TransferJob.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3A93A25F479782F9D7CBD827 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				05F71B83DDC80867D42D6FF8 /* Foundation.framework */,
+				2D60CED18514827D5AAFC254 /* Security.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4E8723F6BE25553C921AB1B3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3D3123702ADA072E67C3AE82 /* AddRemoteView.swift */,
+				AA74D52C72683B29A7EEE88D /* FileDetailView.swift */,
+				B8C9D0E1F2345678901ABCDE /* FileGridItemView.swift */,
+				426E2C5FBA96053A88292B27 /* FileListView.swift */,
+				D4B2C3E5F6789012345ABCDE /* FolderPickerView.swift */,
+				40BFB8599DB152305393C6FA /* RemoteListView.swift */,
+				DB4F985E643DDF5C5ABAC75D /* SettingsView.swift */,
+				121A3111827D26BF7D601CF2 /* TransferListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		64C10DE1AC71306E0B4CAF9D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5E4D356FEEEFC3E1A36ECF8 /* rcloneIos.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		74076EDD15225E19C2D88051 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AF3EBA114209322BD7C838C0 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8D064FD2BD52168CEFDF28BA /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8C4D5E2F13A67B9C4E80D1A2 /* OAuthService.swift */,
+				B57A7D428BC52680B60BBFE6 /* RcloneBridge.swift */,
+				1B2145B87E0189067A1A39BB /* RcloneService.swift */,
+				F6B2C3D4E5A678901234ABCD /* ThumbnailService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		BF4906A0792A0812D747843A /* rcloneIos */ = {
+			isa = PBXGroup;
+			children = (
+				318650769DB71EF6E599E92C /* Info.plist */,
+				C732FAEE226AEA4EFD5BF86B /* App */,
+				389D3B4B316F6A8C63F3DA13 /* Models */,
+				74076EDD15225E19C2D88051 /* Resources */,
+				8D064FD2BD52168CEFDF28BA /* Services */,
+				E87C2854E9431F3133255ED4 /* Utilities */,
+				246088BE1ABB40072ABC23F9 /* ViewModels */,
+				4E8723F6BE25553C921AB1B3 /* Views */,
+			);
+			path = rcloneIos;
+			sourceTree = "<group>";
+		};
+		C732FAEE226AEA4EFD5BF86B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8B315D87BDF192E98D658501 /* ContentView.swift */,
+				6A7711DF0C8C7EA2E504D456 /* rcloneIosApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E87C2854E9431F3133255ED4 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				2EBAC6D8C01C2039AD813D46 /* Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		57FC64AE1D698F841E37024C /* rcloneIos */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5820FE544D1EC5476A1DBCE9 /* Build configuration list for PBXNativeTarget "rcloneIos" */;
+			buildPhases = (
+				4B0FCE120A15706DAD69BA35 /* Sources */,
+				A7933C94BE2C9C06CC9AEC70 /* Resources */,
+				F02F5C13024C259C4B404F48 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = rcloneIos;
+			packageProductDependencies = (
+			);
+			productName = rcloneIos;
+			productReference = F5E4D356FEEEFC3E1A36ECF8 /* rcloneIos.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6A5F713BE12D79C40AC25B76 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					57FC64AE1D698F841E37024C = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A56196D0EB68FA5C2E35D682 /* Build configuration list for PBXProject "rcloneIos" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3705CB3B9B400A1FB710D969;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				57FC64AE1D698F841E37024C /* rcloneIos */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A7933C94BE2C9C06CC9AEC70 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B37A1866D75C0FCDB9CE02AB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4B0FCE120A15706DAD69BA35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F1EEA5C4A2602051E32ECC80 /* AddRemoteView.swift in Sources */,
+				25FEE0AABB7895B4C34B43D6 /* ContentView.swift in Sources */,
+				6E4F648E1CB2CEABF282D2D8 /* Extensions.swift in Sources */,
+				A4F8F4B135BE2BB101EE94B2 /* FileDetailView.swift in Sources */,
+				A7B8C9D0E1F23456789ABCDE /* FileGridItemView.swift in Sources */,
+				F57E3924476C6A769EEEEEBA /* FileItem.swift in Sources */,
+				0445F487908999C2DD471D6B /* FileListView.swift in Sources */,
+				C3A1B2D4E5F678901234ABCD /* FolderPickerView.swift in Sources */,
+				494F0BA29416785243A50FC6 /* FilesViewModel.swift in Sources */,
+				7A8E3C1D92F45AB8C3D70E9F /* OAuthService.swift in Sources */,
+				43F08E078FED99E28A43492D /* RcloneBridge.swift in Sources */,
+				5E1E3ABD6BA7FB700CEA0601 /* RcloneService.swift in Sources */,
+				E5A1B2C3D4F56789ABCD1234 /* ThumbnailService.swift in Sources */,
+				F4A8C1A185A37E31BF9B0E1D /* Remote.swift in Sources */,
+				65DB55B3CD99B59E3C98477B /* RemoteListView.swift in Sources */,
+				88D59126B73ACCB28DED6E36 /* RemotesViewModel.swift in Sources */,
+				451518EA8BC7F47DE4AC7B4E /* SettingsView.swift in Sources */,
+				9F991942164D001464F6CE7F /* TransferJob.swift in Sources */,
+				1B72C1F9182E693B461AA81E /* TransferListView.swift in Sources */,
+				68B256A034F5CA21EA32FD6D /* TransfersViewModel.swift in Sources */,
+				96D9682AD48BEE4F86EFE76B /* rcloneIosApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9A0A27C8CF4E80167DFD43A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = rcloneIos/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = "-ObjC -lc++";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rcloneios.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C38FB8EB57F289D7073A01D3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		E38A33EBE9D28B7C57BB1C59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		F28A486F0FAD8D0B342D45EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = rcloneIos/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = "-ObjC -lc++";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rcloneios.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5820FE544D1EC5476A1DBCE9 /* Build configuration list for PBXNativeTarget "rcloneIos" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A0A27C8CF4E80167DFD43A1 /* Debug */,
+				F28A486F0FAD8D0B342D45EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A56196D0EB68FA5C2E35D682 /* Build configuration list for PBXProject "rcloneIos" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E38A33EBE9D28B7C57BB1C59 /* Debug */,
+				C38FB8EB57F289D7073A01D3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6A5F713BE12D79C40AC25B76 /* Project object */;
+}
